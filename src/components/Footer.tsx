@@ -56,6 +56,13 @@ export default function Footer() {
               >
                 {site.contact.phone}
               </a>
+              {" · "}WhatsApp:{" "}
+              <a
+                href={site.contact.whatsappHref}
+                className="hover:text-brand-600"
+              >
+                {site.contact.whatsapp}
+              </a>
               {" · "}Email:{" "}
               <a
                 href={`mailto:${site.contact.email}`}
