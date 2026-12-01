@@ -16,8 +16,11 @@ export const site = {
   contact: {
     // Business email (active on the company domain via Zoho Mail).
     email: "admin@doubletwinservices.com",
-    phone: "+60 17-930 8556",
-    phoneHref: "+60179308556",
+    // Same number as the Meta Business portfolio (business verification).
+    phone: "+60 11-1516 8556",
+    phoneHref: "+601115168556",
+    whatsapp: "+60 17-930 8556",
+    whatsappHref: "https://wa.me/60179308556",
     addressLine1: "No. 56A, Tingkat 1, Jalan Bahagia",
     addressLine2: "Pekan Sekinchan",
     city: "Sekinchan",
