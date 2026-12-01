@@ -63,6 +63,14 @@ export default function ContactPage() {
                     {site.contact.phone}
                   </a>
                 </Detail>
+                <Detail label="WhatsApp" icon={iconPhone}>
+                  <a
+                    href={site.contact.whatsappHref}
+                    className="text-brand-600 hover:underline"
+                  >
+                    {site.contact.whatsapp}
+                  </a>
+                </Detail>
                 <Detail label="Business Hours" icon={iconClock}>
                   {site.contact.hours}
                 </Detail>
